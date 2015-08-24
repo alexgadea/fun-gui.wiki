@@ -1,5 +1,6 @@
 ## Moverse en la pantalla
 La pantalla está divida en cinco partes principales:
+
 1. El editor de módulos
 2. La consola de evaluación
 3. La consola de información
