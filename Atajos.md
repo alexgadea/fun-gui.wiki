@@ -1,7 +1,7 @@
 ## Moverse en la pantalla
 La pantalla está divida en cinco partes principales:
 
-1. El editor de módulos
+1. El editor de módulos ('Ctrl+T')
 2. La consola de evaluación
 3. La consola de información
 4. La lista de axiomas
