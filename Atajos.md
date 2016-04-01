@@ -5,7 +5,8 @@ La pantalla está divida en cinco partes principales:
 2. La consola de evaluación (`Ctrl+E`)
 3. La consola de información (`Ctrl+I`)
 4. La lista de axiomas       (`Ctrl+L`, para mostrar/ocultar `Ctrl+Alt+L`)
-3. La lista de símbolos      (`Ctrl+B`, para mostrar/ocultar `Ctrl+Alt+B`)
+5. La lista de símbolos      (`Ctrl+B`, para mostrar/ocultar `Ctrl+Alt+B`)
+6. La lista de módulos cargados (`Ctrl+M`, para mostrar/ocultar `Ctrl+Alt+M`)
 
 ## Acciones sobre módulos
 1. Crear un nuevo módulo    (`Ctrl+N`)
